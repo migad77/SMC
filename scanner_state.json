@@ -1,0 +1,225 @@
+{
+    "last_scan": "2026-08-31 12:51:37",
+    "assets": {
+        "BTCUSDT": {
+            "last_price": 78349.1,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "ETHUSDT": {
+            "last_price": 2443.06,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "BNBUSDT": {
+            "last_price": 687.28,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "SOLUSDT": {
+            "last_price": 103.12,
+            "status": "SCANNING",
+            "trend": "RANGING"
+        },
+        "XRPUSDT": {
+            "last_price": 1.3716,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "ADAUSDT": {
+            "last_price": 0.1961,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "DOGEUSDT": {
+            "last_price": 0.08271,
+            "status": "POSITION_OPEN",
+            "trend": "STRONG_BEARISH"
+        },
+        "AVAXUSDT": {
+            "last_price": 7.214,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "DOTUSDT": {
+            "last_price": 0.8281,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "LINKUSDT": {
+            "last_price": 11.261,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "TONUSDT": {
+            "last_price": 1.5901,
+            "status": "SCANNING",
+            "trend": "RANGING"
+        },
+        "LTCUSDT": {
+            "last_price": 48.62,
+            "status": "POSITION_OPEN",
+            "trend": "STRONG_BEARISH"
+        },
+        "NEARUSDT": {
+            "last_price": 1.842,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "UNIUSDT": {
+            "last_price": 5.152,
+            "status": "POSITION_OPEN",
+            "trend": "STRONG_BULLISH"
+        },
+        "APTUSDT": {
+            "last_price": 0.5216,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "ICPUSDT": {
+            "last_price": 2.401,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "ETCUSDT": {
+            "last_price": 7.207,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "FILUSDT": {
+            "last_price": 0.6752,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "SUIUSDT": {
+            "last_price": 0.7214,
+            "status": "POSITION_OPEN",
+            "trend": "STRONG_BEARISH"
+        },
+        "OPUSDT": {
+            "last_price": 0.08755,
+            "status": "POSITION_OPEN",
+            "trend": "STRONG_BEARISH"
+        },
+        "HBARUSDT": {
+            "last_price": 0.07403,
+            "status": "POSITION_OPEN",
+            "trend": "STRONG_BEARISH"
+        },
+        "RNDRUSDT": {
+            "last_price": 6.6161,
+            "status": "SCANNING",
+            "trend": "RANGING"
+        },
+        "VETUSDT": {
+            "last_price": 0.006896,
+            "status": "SCANNING",
+            "trend": "STRONG_BULLISH"
+        },
+        "MKRUSDT": {
+            "last_price": 1650.1,
+            "status": "SCANNING",
+            "trend": "RANGING"
+        },
+        "LDOUSDT": {
+            "last_price": 0.3505,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "ARBUSDT": {
+            "last_price": 0.0863,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "FTMUSDT": {
+            "last_price": 0.7702,
+            "status": "SCANNING",
+            "trend": "RANGING"
+        },
+        "IMXUSDT": {
+            "last_price": 0.1257,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "INJUSDT": {
+            "last_price": 5.009,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "TIAUSDT": {
+            "last_price": 0.3275,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "JUPUSDT": {
+            "last_price": 0.2076,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "SEIUSDT": {
+            "last_price": 0.04453,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "RUNEUSDT": {
+            "last_price": 0.4696,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "PYTHUSDT": {
+            "last_price": 0.0473,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "FETUSDT": {
+            "last_price": 0.1508,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "STXUSDT": {
+            "last_price": 0.2479,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "AAVEUSDT": {
+            "last_price": 124.25,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "WIFUSDT": {
+            "last_price": 0.1927,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "GRTUSDT": {
+            "last_price": 0.01632,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "THETAUSDT": {
+            "last_price": 0.1682,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "GALAUSDT": {
+            "last_price": 0.001716,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        },
+        "DYDXUSDT": {
+            "last_price": 0.1079,
+            "status": "POSITION_OPEN",
+            "trend": "STRONG_BEARISH"
+        },
+        "EGLDUSDT": {
+            "last_price": 3.94,
+            "status": "SCANNING",
+            "trend": "STRONG_BULLISH"
+        },
+        "SANDUSDT": {
+            "last_price": 0.03686,
+            "status": "SCANNING",
+            "trend": "STRONG_BEARISH"
+        }
+    }
+}

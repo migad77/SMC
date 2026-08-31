@@ -1,0 +1,347 @@
+{
+    "balance": 1150.0,
+    "active_positions": {
+        "DOGEUSDT": {
+            "direction": "SHORT",
+            "entry": 0.08198,
+            "stop_loss": 0.084,
+            "take_profit": 0.0799,
+            "be_trigger": 0.0805,
+            "risk": 10.0,
+            "break_even_activated": false,
+            "entry_time": "2026-08-31 04:04:27"
+        },
+        "LTCUSDT": {
+            "direction": "SHORT",
+            "entry": 47.9,
+            "stop_loss": 48.7957,
+            "take_profit": 47.0043,
+            "be_trigger": 47.273,
+            "risk": 10.0,
+            "break_even_activated": false,
+            "entry_time": "2026-08-31 04:04:31"
+        },
+        "SUIUSDT": {
+            "direction": "SHORT",
+            "entry": 0.7106,
+            "stop_loss": 0.7348,
+            "take_profit": 0.6864,
+            "be_trigger": 0.6936,
+            "risk": 10.0,
+            "break_even_activated": false,
+            "entry_time": "2026-08-31 04:04:37"
+        },
+        "OPUSDT": {
+            "direction": "SHORT",
+            "entry": 0.08632,
+            "stop_loss": 0.0892,
+            "take_profit": 0.0835,
+            "be_trigger": 0.0843,
+            "risk": 10.0,
+            "break_even_activated": false,
+            "entry_time": "2026-08-31 04:04:38"
+        },
+        "HBARUSDT": {
+            "direction": "SHORT",
+            "entry": 0.0734,
+            "stop_loss": 0.0747,
+            "take_profit": 0.0721,
+            "be_trigger": 0.0725,
+            "risk": 10.0,
+            "break_even_activated": false,
+            "entry_time": "2026-08-31 04:04:39"
+        },
+        "DYDXUSDT": {
+            "direction": "SHORT",
+            "entry": 0.106,
+            "stop_loss": 0.1098,
+            "take_profit": 0.1022,
+            "be_trigger": 0.1034,
+            "risk": 10.0,
+            "break_even_activated": false,
+            "entry_time": "2026-08-31 04:04:55"
+        },
+        "UNIUSDT": {
+            "direction": "LONG",
+            "entry": 5.147,
+            "stop_loss": 4.8673,
+            "take_profit": 5.4267,
+            "be_trigger": 5.3428,
+            "risk": 10.0,
+            "break_even_activated": false,
+            "entry_time": "2026-08-31 05:06:34"
+        }
+    },
+    "trade_history": [
+        {
+            "symbol": "SOLUSDT",
+            "direction": "LONG",
+            "entry": 106.11,
+            "exit": 106.1,
+            "exit_reason": "Break-Even Hit",
+            "pnl": 0.0,
+            "entry_time": "2026-08-30 17:54:14",
+            "exit_time": "2026-08-30 21:21:17"
+        },
+        {
+            "symbol": "UNIUSDT",
+            "direction": "LONG",
+            "entry": 5.239,
+            "exit": 5.4491,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-30 17:54:23",
+            "exit_time": "2026-08-30 21:51:44"
+        },
+        {
+            "symbol": "OPUSDT",
+            "direction": "SHORT",
+            "entry": 0.0899,
+            "exit": 0.0884,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-30 18:09:29",
+            "exit_time": "2026-08-30 23:45:32"
+        },
+        {
+            "symbol": "ICPUSDT",
+            "direction": "LONG",
+            "entry": 2.469,
+            "exit": 2.43,
+            "exit_reason": "Stop Loss Hit",
+            "pnl": -10.0,
+            "entry_time": "2026-08-30 21:13:55",
+            "exit_time": "2026-08-31 00:39:39"
+        },
+        {
+            "symbol": "FLOWUSDT",
+            "direction": "SHORT",
+            "entry": 0.02822,
+            "exit": 0.0277,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-30 20:42:45",
+            "exit_time": "2026-08-31 01:01:40"
+        },
+        {
+            "symbol": "OPUSDT",
+            "direction": "SHORT",
+            "entry": 0.08855,
+            "exit": 0.0867,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 00:03:51",
+            "exit_time": "2026-08-31 01:01:57"
+        },
+        {
+            "symbol": "DOGEUSDT",
+            "direction": "SHORT",
+            "entry": 0.08458,
+            "exit": 0.0831,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 02:00:14",
+            "exit_time": "2026-08-31 03:17:03"
+        },
+        {
+            "symbol": "UNIUSDT",
+            "direction": "LONG",
+            "entry": 5.437,
+            "exit": 5.1833,
+            "exit_reason": "Stop Loss Hit",
+            "pnl": -10.0,
+            "entry_time": "2026-08-30 22:07:11",
+            "exit_time": "2026-08-31 03:17:15"
+        },
+        {
+            "symbol": "FILUSDT",
+            "direction": "SHORT",
+            "entry": 0.6834,
+            "exit": 0.6705,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 02:00:22",
+            "exit_time": "2026-08-31 03:17:16"
+        },
+        {
+            "symbol": "GALAUSDT",
+            "direction": "SHORT",
+            "entry": 0.00173,
+            "exit": 0.0017,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:02:42",
+            "exit_time": "2026-08-31 03:17:18"
+        },
+        {
+            "symbol": "ADAUSDT",
+            "direction": "SHORT",
+            "entry": 0.2002,
+            "exit": 0.1957,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 02:00:13",
+            "exit_time": "2026-08-31 03:23:16"
+        },
+        {
+            "symbol": "SANDUSDT",
+            "direction": "SHORT",
+            "entry": 0.0385,
+            "exit": 0.0376,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 02:00:41",
+            "exit_time": "2026-08-31 03:23:28"
+        },
+        {
+            "symbol": "FILUSDT",
+            "direction": "SHORT",
+            "entry": 0.6779,
+            "exit": 0.664,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:17:57",
+            "exit_time": "2026-08-31 03:23:30"
+        },
+        {
+            "symbol": "GALAUSDT",
+            "direction": "SHORT",
+            "entry": 0.00173,
+            "exit": 0.0017,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:18:13",
+            "exit_time": "2026-08-31 03:23:35"
+        },
+        {
+            "symbol": "TIAUSDT",
+            "direction": "SHORT",
+            "entry": 0.3333,
+            "exit": 0.3243,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:02:33",
+            "exit_time": "2026-08-31 03:29:32"
+        },
+        {
+            "symbol": "OPUSDT",
+            "direction": "SHORT",
+            "entry": 0.0888,
+            "exit": 0.0864,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:02:26",
+            "exit_time": "2026-08-31 03:29:36"
+        },
+        {
+            "symbol": "DOGEUSDT",
+            "direction": "SHORT",
+            "entry": 0.08364,
+            "exit": 0.0819,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:17:48",
+            "exit_time": "2026-08-31 03:29:37"
+        },
+        {
+            "symbol": "FILUSDT",
+            "direction": "SHORT",
+            "entry": 0.6779,
+            "exit": 0.664,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:33:29",
+            "exit_time": "2026-08-31 03:33:34"
+        },
+        {
+            "symbol": "GALAUSDT",
+            "direction": "SHORT",
+            "entry": 0.00173,
+            "exit": 0.0017,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:33:46",
+            "exit_time": "2026-08-31 03:33:53"
+        },
+        {
+            "symbol": "DOGEUSDT",
+            "direction": "SHORT",
+            "entry": 0.08364,
+            "exit": 0.0819,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:33:21",
+            "exit_time": "2026-08-31 03:35:02"
+        },
+        {
+            "symbol": "OPUSDT",
+            "direction": "SHORT",
+            "entry": 0.0888,
+            "exit": 0.0864,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:33:31",
+            "exit_time": "2026-08-31 03:35:02"
+        },
+        {
+            "symbol": "TIAUSDT",
+            "direction": "SHORT",
+            "entry": 0.3333,
+            "exit": 0.3243,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:33:38",
+            "exit_time": "2026-08-31 03:36:00"
+        },
+        {
+            "symbol": "DOGEUSDT",
+            "direction": "SHORT",
+            "entry": 0.08364,
+            "exit": 0.0819,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:48:53",
+            "exit_time": "2026-08-31 03:48:59"
+        },
+        {
+            "symbol": "FILUSDT",
+            "direction": "SHORT",
+            "entry": 0.6779,
+            "exit": 0.664,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:49:02",
+            "exit_time": "2026-08-31 03:49:10"
+        },
+        {
+            "symbol": "OPUSDT",
+            "direction": "SHORT",
+            "entry": 0.0888,
+            "exit": 0.0864,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:49:04",
+            "exit_time": "2026-08-31 03:49:10"
+        },
+        {
+            "symbol": "TIAUSDT",
+            "direction": "SHORT",
+            "entry": 0.3333,
+            "exit": 0.3243,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:49:11",
+            "exit_time": "2026-08-31 03:49:18"
+        },
+        {
+            "symbol": "GALAUSDT",
+            "direction": "SHORT",
+            "entry": 0.00173,
+            "exit": 0.0017,
+            "exit_reason": "Take Profit Hit",
+            "pnl": 10.0,
+            "entry_time": "2026-08-31 03:49:19",
+            "exit_time": "2026-08-31 03:49:25"
+        }
+    ]
+}
