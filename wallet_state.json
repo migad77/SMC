@@ -11,16 +11,6 @@
             "break_even_activated": false,
             "entry_time": "2026-08-31 04:04:27"
         },
-        "LTCUSDT": {
-            "direction": "SHORT",
-            "entry": 47.9,
-            "stop_loss": 48.7957,
-            "take_profit": 47.0043,
-            "be_trigger": 47.273,
-            "risk": 10.0,
-            "break_even_activated": false,
-            "entry_time": "2026-08-31 04:04:31"
-        },
         "SUIUSDT": {
             "direction": "SHORT",
             "entry": 0.7106,
@@ -342,6 +332,16 @@
             "pnl": 10.0,
             "entry_time": "2026-08-31 03:49:19",
             "exit_time": "2026-08-31 03:49:25"
+        },
+        {
+            "symbol": "LTCUSDT",
+            "direction": "SHORT",
+            "entry": 47.9,
+            "exit": 48.7957,
+            "exit_reason": "Stop Loss Hit",
+            "pnl": -10.0,
+            "entry_time": "2026-08-31 04:04:31",
+            "exit_time": "2026-08-31 13:10:39"
         }
     ]
 }
